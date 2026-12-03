@@ -21,7 +21,7 @@ where usuario = 'juliasilvasp';
 
 ## Como cheguei aqui
 
-Antes dos dados, passei 3,5 anos no Itaú: atendimento, controle de crédito e venda de
+Antes dos dados, passei quase 4 anos no Itaú: atendimento, controle de crédito e venda de
 produtos financeiros. Foi lá que aprendi a explicar número para quem não é da área,
 o que hoje uso todo dia.
 
