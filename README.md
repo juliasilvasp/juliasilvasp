@@ -2,7 +2,7 @@
 
 Trabalho com dados em gerenciamento de riscos de seguro de transporte.
 Na prática: pego o que acontece na estrada (viagens, eventos, sinistros) e transformo
-em painéis que ajudam o time a decidir onde olhar primeiro.
+em painéis que mostram à equipe quais riscos olhar primeiro.
 
 Hoje sou estagiária de Dados e BI na **AKAD Seguros**, onde montei a estrutura de BI
 da área praticamente do zero. Os painéis são usados por outros times e pela liderança.
@@ -21,7 +21,7 @@ where usuario = 'juliasilvasp';
 
 ## Como cheguei aqui
 
-Antes dos dados, passei quase 4 anos no Itaú: atendimento, controle de crédito e venda de
+Antes dos dados, passei 3,5 anos no Itaú: atendimento, controle de crédito e venda de
 produtos financeiros. Foi lá que aprendi a explicar número para quem não é da área,
 o que hoje uso todo dia.
 
